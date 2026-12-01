@@ -1,5 +1,5 @@
 window.MEMBERS_DATA = {
-  "updatedAt": "2026-11-23T23:14:13.965Z",
+  "updatedAt": "2026-12-01T00:50:23.994Z",
   "source": "monday",
   "intro": "A current view of the member network, refreshed from Monday and organized by membership tier.",
   "tiers": [
@@ -320,6 +320,13 @@ window.MEMBERS_DATA = {
           "website": "https://www.edgeandnode.com/",
           "description": "",
           "logoPath": "members-assets/edge-node-ventures-inc.svg?v=3298348173-EN-Wordmark-White_2x.svg-13732-image-svg-xml"
+        },
+        {
+          "name": "Ember Protocol Inc.",
+          "tier": "General",
+          "website": "https://ember.so/",
+          "description": "",
+          "logoPath": "members-assets/ember-protocol-inc.svg?v=3298411500-section.svg-226663-image-svg-xml"
         },
         {
           "name": "Enzyme Foundation",
@@ -762,11 +769,11 @@ window.MEMBERS_DATA = {
           "logoPath": "members-assets/dec-institute.png?v=3298362337-image.png-2380-image-png"
         },
         {
-          "name": "DLA Piper UK LLP",
+          "name": "DLA Piper",
           "tier": "Associate",
           "website": "https://www.dlapiper.com/en",
           "description": "",
-          "logoPath": "members-assets/dla-piper-uk-llp.svg?v=3298408052-DLA_Piper_White.svg-3660-image-svg-xml"
+          "logoPath": "members-assets/dla-piper.svg?v=3298408052-DLA_Piper_White.svg-3660-image-svg-xml"
         },
         {
           "name": "Global Blockchain Business Council",
