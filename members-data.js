@@ -1,5 +1,5 @@
 window.MEMBERS_DATA = {
-  "updatedAt": "2026-12-01T00:50:23.994Z",
+  "updatedAt": "2026-12-08T01:06:32.844Z",
   "source": "monday",
   "intro": "A current view of the member network, refreshed from Monday and organized by membership tier.",
   "tiers": [
@@ -469,6 +469,13 @@ window.MEMBERS_DATA = {
           "logoPath": ""
         },
         {
+          "name": "Kresus Labs Inc",
+          "tier": "General",
+          "website": "https://kresus.com/",
+          "description": "",
+          "logoPath": "members-assets/kresus-labs-inc.svg?v=3373061011-Kresus-primary-logo-white.svg-5974-image-svg-xml"
+        },
+        {
           "name": "KRO Brokers, SPC",
           "tier": "General",
           "website": "https://www.kromarketplace.com/",
@@ -642,6 +649,13 @@ window.MEMBERS_DATA = {
           "website": "https://send.it/",
           "description": "",
           "logoPath": "members-assets/send-inc.png?v=3298394537-logo_send.png-3013-image-png"
+        },
+        {
+          "name": "Softstack GmbH",
+          "tier": "General",
+          "website": "https://softstack.io/",
+          "description": "",
+          "logoPath": "members-assets/softstack-gmbh.svg?v=3412896603-softstack_Logo_Monochrome_White.svg-8376-image-svg-xml"
         },
         {
           "name": "Taiwan Depository & Clearing Corporation",
