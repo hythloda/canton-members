@@ -1,5 +1,5 @@
 window.MEMBERS_DATA = {
-  "updatedAt": "2026-12-08T01:06:32.844Z",
+  "updatedAt": "2026-12-15T09:20:36.995Z",
   "source": "monday",
   "intro": "A current view of the member network, refreshed from Monday and organized by membership tier.",
   "tiers": [
